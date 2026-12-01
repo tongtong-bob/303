@@ -1,5 +1,5 @@
 {
-    "version": "1.149.0-1796028541995",
+    "version": "1.150.0-1796144679824",
     "description": "Visual Studio Code is a lightweight but powerful source code editor (Insiders, Portable Edition).",
     "homepage": "https://code.visualstudio.com/",
     "license": {
@@ -15,7 +15,7 @@
     "architecture": {
         "64bit": {
             "url": "https://update.code.visualstudio.com/latest/win32-x64-archive/insider#/dl.7z",
-            "hash": "c690d92ce141b5e9145316ebd7a53686cba5c5a927bd2e1cb78ea7c931cdef9f"
+            "hash": "faaa4a8da182ea459160549d15bae48d25780f3b67700fe36ae17710ab88bc0a"
         },
         "32bit": {
             "url": "https://update.code.visualstudio.com/latest/win32-archive/insider#/dl.7z",
@@ -23,7 +23,7 @@
         },
         "arm64": {
             "url": "https://update.code.visualstudio.com/latest/win32-arm64-archive/insider#/dl.7z",
-            "hash": "5e9b27d7e91f372328a856505a46bb4feeab751becd81a764fc75d83591a5a3a"
+            "hash": "8fdae5ba14958021b07824c7bc9357ae092e35657c91fcb7f11ef126fead835d"
         }
     },
     "post_install": [
