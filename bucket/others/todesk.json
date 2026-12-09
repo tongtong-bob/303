@@ -1,10 +1,10 @@
 {
     "homepage": "https://www.todesk.com/",
     "description": "ToDesk Windows客户端. ",
-    "version": "5.4.1.0",
+    "version": "5.5.0.0",
     "license": "Proprietary",
     "url": "https://dl.todesk.com/windows/ToDesk_Setup.exe#/dl.7z",
-    "hash": "d2ac84411f6f5f16a09e2d8ea8a7bf2076b1975608ef810cd0f4163389913028",
+    "hash": "a9b205d6fa6c52807abbd68c8e2a28c047ec2ba3d8eb66d0faa0161e6dc4eb85",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\config.ini\")) {",
         "    New-Item -Force -Path \"$persist_dir\\config.ini\" -ItemType File -Value \"[ConfigInfo]`nautoStart=0\" | Out-Null",
